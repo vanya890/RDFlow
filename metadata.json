@@ -1,0 +1,6 @@
+{
+  "name": "RDexec MCP OAuth Client",
+  "description": "Streamable HTTP Model Context Protocol client with OAuth 2.1 S256 PKCE, RFC 9728/8414 discovery, and HTTPS Client ID Metadata Documents (CIMD) for RDexec.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
