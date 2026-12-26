@@ -1,0 +1,17 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/vanya890/RDFlow@main/public/client-metadata.json",
+  "client_name": "RDexec MCP OAuth Client",
+  "client_uri": "https://ais-dev-irpcorqi6ie53yjmwhzdmv-12429756898.europe-west3.run.app",
+  "redirect_uris": [
+    "https://ais-dev-irpcorqi6ie53yjmwhzdmv-12429756898.europe-west3.run.app/auth/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "devices:list devices:read devices:manage process:read process:execute process:manage files:read files:write files:manage calls:read history:read history:manage identity:read usage:read network:read feedback:write openid profile email offline_access"
+}
